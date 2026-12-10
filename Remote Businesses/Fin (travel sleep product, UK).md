@@ -1,6 +1,4 @@
-# Travel sleep product guy (UK, Bali)
-
-*Name not yet known. Rename this note once we have it.*
+# Fin (travel sleep product, UK)
 
 - **Business:** a DTC brand making a travel sleep product: a sleeping pillow or a hoodie for sleeping while travelling (not sure which)
 - **Model:** DTC e-commerce, physical product
@@ -19,7 +17,7 @@
 - One product solving one problem can carry a business for years.
 
 ## Questions to fill in
-- His name, and the brand name or link?
+- The brand name or link?
 - Is it the pillow or the hoodie?
 - Who are his customers, and where (UK, US, everywhere)?
 - How does he get customers: ads, Amazon, creators?

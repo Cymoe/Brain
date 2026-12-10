@@ -10,7 +10,7 @@ One note per person, named after them (e.g. `Remote Businesses/Jane Doe.md`), us
 | [[Solar marketing automation guy (UK)]] | Marketing automation for US solar companies, full time | Niche agency | Met in person |
 | [[Nose strips DTC guy (Bali)]] | Nose strip brand, DTC in the US, testing samples first | DTC e-commerce | Met in person, Bali |
 | [[Jewelry brand guy (Dutch)]] | 7-figure elegant jewelry brand for women in the UK and Europe, sold through women creators | DTC brand | Met in person |
-| [[Travel sleep product guy (UK, Bali)]] | Travel sleep pillow or hoodie, six figures, year 2–3 | DTC e-commerce | Met in person, Bali |
+| [[Fin (travel sleep product, UK)]] | Travel sleep pillow or hoodie, six figures, year 2–3 | DTC e-commerce | Met in person, Bali |
 
 ## Patterns I keep seeing
 - **One narrow niche.** Hijabs for Indonesian women; automation only for solar companies. ([[Hijab store founder (Singapore)]], [[Solar marketing automation guy (UK)]])
