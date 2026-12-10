@@ -14,7 +14,7 @@ One note per person, named after them (e.g. `Remote Businesses/Jane Doe.md`), us
 
 ## Patterns I keep seeing
 - **One narrow niche.** Hijabs for Indonesian women; automation only for solar companies. ([[Hijab store founder (Singapore)]], [[Solar marketing automation guy (UK)]])
-- **Living in one country, selling into another.** Singapore → Indonesia; UK → US; Bali → US; Netherlands → UK/Europe; UK → Bali.
+- **Living in one country, selling into another.** Singapore → Indonesia; UK → US; Bali → US; Netherlands → UK/Europe.
 - **The US is the target market** for 2 of 5, from outside the US.
 - **Physical products without being near the stock.** Hijabs, nose strips, jewelry, travel sleep gear: makers and suppliers do the handling.
 - **Products for women, sold by understanding women customers.** Hijabs; jewelry designed from women creators' feedback.
