@@ -21,4 +21,4 @@ One note per person, named after them (e.g. `Remote Businesses/Jane Doe.md`), us
 - **Products for women, sold by understanding women customers.** Hijabs; jewelry designed from women creators' feedback.
 - **DTC physical products are the most common model** (5 of 6): one simple product, one clear buyer.
 - **Bali is a base** for 2 of 6 (nose strips, travel sleep gear).
-- **The UK is home** for 3 of 6 (solar automation, Fin, neon signs), all selling outside the UK.
+- **The UK is home** for 3 of 6 (solar automation, Fin, neon signs). Two sell outside the UK (US, Australia); Fin's market is unknown.
