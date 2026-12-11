@@ -14,6 +14,8 @@ One note per person, named after them (e.g. `Remote Businesses/Jane Doe.md`), us
 | [[Neon sign shop founder (UK)]] | Custom neon signs for the Australian market | DTC e-commerce, made to order | Met in person |
 | [[Connor Gross]] | The Custom Captain: custom boating apparel, 200,000+ orders, acquired May 2026 | DTC e-commerce, made to order | LinkedIn |
 
+See [[The big picture]] for what it all adds up to.
+
 ## Patterns I keep seeing
 - **One narrow niche.** Hijabs for Indonesian women; automation only for solar companies. ([[Hijab store founder (Singapore)]], [[Solar marketing automation guy (UK)]])
 - **Living in one country, selling into another.** Singapore → Indonesia; UK → US; Bali → US; Netherlands → UK/Europe; UK → Australia.
