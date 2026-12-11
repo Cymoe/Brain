@@ -14,4 +14,6 @@ The app I run the business from. Live at www.webbleads.com. (Inside the code it'
 - The preview only shows screen changes: the app's data and backend are shared with the live site.
 - The steps are written down in the app's `CLAUDE.md`, so every Claude session follows them.
 
+Full tour of every screen: [[Webb Leads tour]]
+
 Related: [[How I work with Claude]]
