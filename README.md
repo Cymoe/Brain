@@ -10,4 +10,5 @@ My second brain: plain notes I own, written in Obsidian on the iPad, readable by
 - **Ideas**: ideas worth keeping, not yet projects.
 - **Daily**: one note per day, named `YYYY-MM-DD`.
 - **Remote Businesses**: people I've seen or met running businesses remotely, and what works for them.
+- **Run From Anywhere**: my goal of running the business from anywhere, and everything that gets me there.
 - **Archive**: finished or dead notes. Moved here, never deleted.
