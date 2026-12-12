@@ -13,4 +13,6 @@ The brand homeowners see. Trades: **painting** and **hardscaping**.
 - **AI effects** ads: the paint-splash opener on a finished photo, then a before washing into its after. No music, fills the feed frame.
 - Look: approved Dec 4 2026, inspired by Foreplay: ad cards that look like real Facebook posts, idea boards (To review / Kept / Killed), and a step-by-step "Create ads" window with a live preview. Kept in the app's own fonts and colours, not the "aggressive" Anton look.
 
+Creative: [[Ad rules]], [[The look]], [[Creative decisions log]]
+
 Plans: [[Ad channels beyond Meta]], [[Cartoon animation story ads]]
