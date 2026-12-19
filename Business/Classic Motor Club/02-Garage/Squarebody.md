@@ -5,9 +5,9 @@ updated: 2026-12-18
 
 # Squarebody parts pilot
 
-[[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] · Proposed 30-day test · No group launched or partner secured
+[[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] · Proposed 30-day test · Group launched, no partner reported
 
-**Facebook name** — 1973–87 Chevy & GMC Squarebody Trucks | Parts Wanted & Builds
+**Facebook group** — Squarebody Union | 1973–1987 Chevy & GMC Trucks
 
 **Promise** — Show us the truck, tell us what’s missing, and come back Friday to see which leads worked.
 

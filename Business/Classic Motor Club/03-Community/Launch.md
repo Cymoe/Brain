@@ -5,6 +5,8 @@ updated: 2026-12-18
 
 # Facebook launch plan
 
+[[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] documents what went live. The material below is planning guidance.
+
 [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]]
 
 ## Draft group description

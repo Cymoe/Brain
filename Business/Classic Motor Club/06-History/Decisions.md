@@ -25,9 +25,13 @@ Keep the full 27-note collection in the public Brain vault under Business → Cl
 
 Launch with Squarebodies and aim for the first 10,000 Facebook group members organically. This resolves the model question in D001. See [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]].
 
+## D006 • 2026-12-18 • Owner direction
+
+Squarebody Union launched as a public Facebook group with Concept 3. The owner requested a separate Facebook Page under the same brand. [[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] · [[Business/Classic Motor Club/03-Community/Facebook Page|Facebook Page setup]].
+
 ## Still open
 
-Name, location scope, pricing, paid benefits, launch date and staffing. The earlier 1960–66 C10 pilot is deferred. Membership pricing remains a proposal.
+Page handle, location scope, pricing, paid benefits and staffing. The earlier 1960–66 C10 pilot is deferred. Membership pricing remains a proposal.
 
 Append future decisions in order using [[Business/Classic Motor Club/90-Templates/Decision-template|Decision template]]. If superseded, retain the original and point to its replacement.
 

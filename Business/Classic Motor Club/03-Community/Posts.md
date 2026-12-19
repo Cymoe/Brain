@@ -5,6 +5,8 @@ updated: 2026-12-18
 
 # The first seven posts
 
+[[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] documents what went live. The material below is planning guidance.
+
 Use one prompt at a time. Rotate the model and year only when adapting for another community. Use original or permissioned pictures.
 
 | Day | Ready-to-post prompt | Signal |

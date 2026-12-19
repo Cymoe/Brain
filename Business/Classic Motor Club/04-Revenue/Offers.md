@@ -40,6 +40,10 @@ Before selling anything, check capacity, promised deliverables and costs in [[Bu
 
 The [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]] tests a $150 one-off package before asking for $250 monthly. Both are experimental prices. See [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] for competitor offers.
 
+## Founding collection
+
+[[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] records the optional merchandise concepts and draft pricing. No product sales or recurring subscriptions have been reported.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

@@ -5,13 +5,13 @@ updated: 2026-12-18
 
 # First 10,000 Squarebody members
 
-**Decision D005** — One organic Facebook group for 1973–87 Chevrolet and GMC Squarebody pickups. Target 10,000 members. The name, US focus, public setting and targets below are recommendations. No launch date or results recorded.
+**Decision D005** — One organic Facebook group for 1973–87 Chevrolet and GMC Squarebody pickups. Target 10,000 members. Public group launched December 18. US focus and pacing targets are proposals. [[Business/Classic Motor Club/03-Community/Launch record|Group launch record]].
 
 ## What makes this worth joining?
 
 A weekly parts hunt with public follow-up. Every Wednesday assemble the open requests. Every Friday publish what worked, what failed and what is still missing. An owner should be able to show a friend one specific reason to join.
 
-**Suggested name** — 1973–87 Chevy & GMC Squarebody Trucks | Parts Wanted & Builds
+**Live name** — Squarebody Union | 1973–1987 Chevy & GMC Trucks
 
 **Cover line** — Show your truck. Find your part. Wednesday parts hunt.
 

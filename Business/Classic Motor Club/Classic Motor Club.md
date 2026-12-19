@@ -7,7 +7,7 @@ updated: 2026-12-18
 
 Build a Facebook community where classic vehicle owners share stories, find parts and make better buying decisions. Learn which of those needs is worth paying for.
 
-**Start with [[Business/Classic Motor Club/00-Home/Current|Current position]].** Classic Motor Club is a working repository name. No public brand has been selected.
+**Start with [[Business/Classic Motor Club/00-Home/Current|Current position]].** Squarebody Union is live as a Facebook group. [[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] · [[Business/Classic Motor Club/03-Community/Facebook Page|Facebook Page setup]].
 
 **Squarebodies selected** · [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]] · [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] · [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]
 

@@ -5,6 +5,8 @@ updated: 2026-12-18
 
 # Pinned trading rules and moderator guide
 
+[[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] documents what went live. The material below is planning guidance.
+
 ## Public rules
 
 1. Post only vehicles or parts you own or are authorized to represent. State the year, model, condition, asking price and general location.

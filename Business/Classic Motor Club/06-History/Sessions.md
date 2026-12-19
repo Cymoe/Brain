@@ -30,6 +30,10 @@ Added [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook
 
 D005 records the owner’s choice. Added [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]], updated launch, garage, current priorities, dashboard and scorecard. No group launch or outreach reported. Next, find five founding owners and two parts specialists.
 
+## 2026-12-18 • Squarebody Union group live
+
+D006 records the name and Page request. Updated the dashboard, current priorities, scorecard, group guidance, offers and pilot. [[Business/Classic Motor Club/03-Community/Launch record|Group launch record]] captures six rules, the posted content, design and optional founding bundle. [[Business/Classic Motor Club/03-Community/Facebook Page|Facebook Page setup]] includes the draft copy and checks. Confirm both URLs and first owner introductions next.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

@@ -5,7 +5,7 @@ updated: 2026-12-18
 
 # Weekly scorecard
 
-**No measured results yet.** Use a dash for missing observations and zero only for a measured zero. Add a row per week and model.
+**Launch snapshot, 2026-12-18** — One group member visible at setup. Current total and first full week pending. [[Business/Classic Motor Club/03-Community/Launch record|Group launch record]]. Use a dash for missing observations and zero only for a measured zero. Add a row per week and model.
 
 | Week ending | Model | Members | Contributors | Returning | Requests | Solved | Offer seen | Paid starts | MRR |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|
