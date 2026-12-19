@@ -5,11 +5,13 @@ updated: 2026-12-18
 
 # Facebook launch plan
 
+[[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]]
+
 ## Draft group description
 
-> A place for people who own, restore or still miss a 1960–66 Chevy or GMC pickup. Show us your truck, tell us how you found it, or ask for help with the part holding up your build. We welcome everything from working farm trucks to frame-off restorations. Keep buying advice public and report suspicious payment requests to the moderators.
+> A place for people who own, restore or still miss a 1973–87 Chevy or GMC Squarebody pickup. Wednesday is our parts hunt. On Friday, we report what owners found. Show us your truck, tell us how you found it, or ask for help with the part holding up your build. We welcome everything from working farm trucks to frame-off restorations. Keep buying advice public and report suspicious payment requests to the moderators.
 
-## Join questions
+## Welcome questions
 
 1. What year and model do you have, want, or remember?
 2. What would you most like help with this month?

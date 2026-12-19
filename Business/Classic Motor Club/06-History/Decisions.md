@@ -21,9 +21,13 @@ Use Cymoe/classic-motor-club as a public repository for now. Keep sensitive reco
 
 Keep the full 27-note collection in the public Brain vault under Business → Classic Motor Club. Visibility may be revisited later.
 
+## D005 • 2026-12-18 • Owner direction
+
+Launch with Squarebodies and aim for the first 10,000 Facebook group members organically. This resolves the model question in D001. See [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]].
+
 ## Still open
 
-First model, name, location scope, pricing, paid benefits, launch date and staffing. The C10 pilot and $99 annual membership are proposals.
+Name, location scope, pricing, paid benefits, launch date and staffing. The earlier 1960–66 C10 pilot is deferred. Membership pricing remains a proposal.
 
 Append future decisions in order using [[Business/Classic Motor Club/90-Templates/Decision-template|Decision template]]. If superseded, retain the original and point to its replacement.
 

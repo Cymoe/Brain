@@ -19,6 +19,14 @@ updated: 2026-12-18
 
 Link the weekly note here. Capture what changed in [[Business/Classic Motor Club/05-Fieldwork/Learnings|Member evidence]].
 
+## Organic acquisition
+
+[[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]]. Add one row each week. Keep personal details outside Brain.
+
+| Week | Opening members | Closing members | Net change | Self-reported sources | Partners who shared | Repeat contributors | Confirmed finds | Admin hours |
+|---|---:|---:|---:|---|---:|---:|---:|---:|
+| — | — | — | — | — | — | — | — | — |
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

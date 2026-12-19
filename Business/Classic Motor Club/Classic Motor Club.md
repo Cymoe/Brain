@@ -9,7 +9,7 @@ Build a Facebook community where classic vehicle owners share stories, find part
 
 **Start with [[Business/Classic Motor Club/00-Home/Current|Current position]].** Classic Motor Club is a working repository name. No public brand has been selected.
 
-**Which group should we test?** [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] · [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]
+**Squarebodies selected** · [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]] · [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] · [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]
 
 ## Find the answer
 

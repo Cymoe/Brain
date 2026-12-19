@@ -26,6 +26,10 @@ Append new entries with date, changes, evidence, decisions, unresolved items and
 
 Added [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] and the [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]. Updated dashboard, current position, garage, sources, offers and experiment register. Squarebody leads for recurring sponsorship potential. F-100 is the alternative. Earlier C10 materials remain available. No founder choice, launch or sale recorded. Next, assess access to five owners and two parts sources and check actual group activity.
 
+## 2026-12-18 • Squarebodies selected
+
+D005 records the owner’s choice. Added [[Business/Classic Motor Club/03-Community/Organic growth|Organic growth to 10,000]], updated launch, garage, current priorities, dashboard and scorecard. No group launch or outreach reported. Next, find five founding owners and two parts specialists.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]
