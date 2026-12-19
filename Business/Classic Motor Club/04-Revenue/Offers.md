@@ -36,6 +36,10 @@ An expression of interest is not a sale. Run E02 before E03 in [[Business/Classi
 
 Before selling anything, check capacity, promised deliverables and costs in [[Business/Classic Motor Club/04-Revenue/Economics|Revenue model]].
 
+## Supplier-first alternative
+
+The [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]] tests a $150 one-off package before asking for $250 monthly. Both are experimental prices. See [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] for competitor offers.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

@@ -18,6 +18,10 @@ Sources carried forward from the 2026-12-18 discussion. Recheck before quoting p
 
 Use [[Business/Classic Motor Club/90-Templates/Evidence-template|Evidence template]] for deeper research. Link findings to [[Business/Classic Motor Club/01-Strategy/Market|Market size and reachable audience]] or the relevant model.
 
+## 2026-12-18 • Facebook competitors
+
+[[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] contains dated operator claims, owner anecdotes, pricing and a separate forum sample. Facebook activity and demographics remain unverified.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

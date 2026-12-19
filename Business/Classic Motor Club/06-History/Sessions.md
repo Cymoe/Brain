@@ -22,6 +22,10 @@ Copied the club notes into Business → Classic Motor Club in Brain. Open the cl
 
 Append new entries with date, changes, evidence, decisions, unresolved items and next action. Keep the latest entry at the bottom.
 
+## 2026-12-18 • Facebook market research
+
+Added [[Business/Classic Motor Club/01-Strategy/Facebook group research|Facebook group research]] and the [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]. Updated dashboard, current position, garage, sources, offers and experiment register. Squarebody leads for recurring sponsorship potential. F-100 is the alternative. Earlier C10 materials remain available. No founder choice, launch or sale recorded. Next, assess access to five owners and two parts sources and check actual group activity.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]

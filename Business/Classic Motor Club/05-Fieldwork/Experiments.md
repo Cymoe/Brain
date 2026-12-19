@@ -21,6 +21,10 @@ Only after a deliverable is ready and the owner chooses a price, invite 25 disti
 
 For each run use [[Business/Classic Motor Club/90-Templates/Experiment-template|Experiment template]], add its link here and update [[Business/Classic Motor Club/05-Fieldwork/Scorecard|Weekly scorecard]]. Log the outcome even when inconclusive.
 
+## E04 • Will specialist suppliers renew?
+
+Proposed alternative to E03 after E01 and E02. See [[Business/Classic Motor Club/02-Garage/Squarebody|Squarebody pilot]]. Track realized sales and paid renewal separately. A one-time sponsorship does not count toward MRR.
+
 ---
 
 [[Business/Classic Motor Club/Classic Motor Club|Home]]
