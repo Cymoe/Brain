@@ -1,0 +1,27 @@
+---
+status: active
+updated: 2026-12-18
+---
+
+# Session handoffs
+
+## 2026-12-18 • Initial vault
+
+- **Context** — Captured the dealership experience, Facebook idea, owner direction and model candidates in [[Business/Classic Motor Club/01-Strategy/Brief|Founder brief]], [[Business/Classic Motor Club/02-Garage/Garage|Model communities]] and [[Business/Classic Motor Club/06-History/Decisions|Decision log]].
+- **Work** — Split source evidence from market assumptions. Separated recurring revenue from one-time income in [[Business/Classic Motor Club/04-Revenue/Economics|Revenue model]]. Drafted [[Business/Classic Motor Club/03-Community/Launch|Facebook launch plan]] and three tests.
+- **Unknowns** — No confirmed pilot, launch, audience, sales or supplier terms.
+- **Next** — Start at [[Business/Classic Motor Club/00-Home/Current|Current position]]. Choose the community where five owners could share original stories.
+
+## 2026-12-18 • Repository setup
+
+The owner created Cymoe/classic-motor-club and approved public visibility in [[Business/Classic Motor Club/06-History/Decisions|D003]]. The vault lives at the root of main. Next, choose the founding model in [[Business/Classic Motor Club/00-Home/Current|Current position]].
+
+## 2026-12-18 • Brain import
+
+Copied the club notes into Business → Classic Motor Club in Brain. Open the club dashboard to navigate. The two repositories have independent histories. Next, choose the first model group.
+
+Append new entries with date, changes, evidence, decisions, unresolved items and next action. Keep the latest entry at the bottom.
+
+---
+
+[[Business/Classic Motor Club/Classic Motor Club|Home]]
